@@ -1,8 +1,8 @@
 # Evaluasi empiris Hash Table dan Binary Search pada prototipe presensi mahasiswa
 
 Skrip, data mentah, dan hasil untuk naskah **"Evaluasi Empiris Hash Table dan Binary Search pada Prototipe Presensi Mahasiswa"**
-(Reuben Ezera Agoes, Vira Yunita; Program Studi Informatika, Universitas Pembangunan Jaya).
-Dosen pengampu: Riny Nurhajati, S.T., M.T.I.
+(Reuben Ezera Agoes, Vira Yunita, Riny Nurhajati; Program Studi Informatika, Universitas Pembangunan Jaya).
+Penulis ketiga sekaligus dosen pengampu: Riny Nurhajati, S.T., M.T.I.
 Naskah: *(tautan ditambahkan setelah naskah terbit atau diterima)*.
 
 *English summary:* an in-memory student-attendance prototype (Python) and the scripts used to measure lookup, preprocessing,
@@ -62,6 +62,13 @@ cloud yang diketahui berjalan (dilaporkan penulis, tidak dipantau dengan alat). 
 | Table 11, Fig. 4 | `data_pertumbuhan.csv` |
 | Table 12 | `hasil_benchmark_rekap.md` |
 | Table 13 | `data_biaya_presensi.csv`, `data_biaya_presensi_ringkas.json`, `data_biaya_presensi_memori.json` |
+
+Catatan pemetaan: Table 6 dan Table 7 berasal dari `benchmark_eksperimen.py` (100 pencarian, 50 hit dan 50 miss dengan batch hit dan miss terpisah, 10 pengulangan).
+Table 8, Table 9, dan Fig. 1 berasal dari `benchmark_biaya.py` (query yang sama dibangkitkan ulang tiap pengulangan, tetapi hit dan miss digabung dalam satu batch yang diacak).
+Karena dua percobaan terpisah, waktu per pencarian tidak identik; bandingkan Table 6 (ms per 100 pencarian, bagi 100 lalu kali 1.000 untuk µs) dengan Table 8 (µs per pencarian).
+Revisi 2: pengukuran preprocessing, lookup (`benchmark_biaya.py`), rekap (`benchmark_rekap.py`), dan `put()` key gabungan memakai 10 pengulangan pada setiap ukuran.
+Kasus regresi ID sesi `None` adalah `VL-3` (`uji_fungsional.py` baris 208; baris hasil di `hasil_uji_fungsional.csv`).
+
 
 ## Catatan dan batasan
 
