@@ -1,0 +1,20 @@
+{
+  "1000": {
+    "kerangka_bytes": 24608,
+    "record_total_bytes": 491440,
+    "bytes_per_record": 491.44,
+    "bucket_array_bytes": 12144
+  },
+  "10000": {
+    "kerangka_bytes": 229920,
+    "record_total_bytes": 4740790,
+    "bytes_per_record": 474.079,
+    "bucket_array_bytes": 120160
+  },
+  "100000": {
+    "kerangka_bytes": 2281824,
+    "record_total_bytes": 47220958,
+    "bytes_per_record": 472.20958,
+    "bucket_array_bytes": 1200064
+  }
+}

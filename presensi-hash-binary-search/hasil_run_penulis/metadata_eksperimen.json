@@ -1,0 +1,36 @@
+{
+  "waktu_run": "2026-12-16T23:28:54",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "jumlah_cpu_logis": 16,
+  "governor_cpu": "tidak tersedia",
+  "ram": "TIDAK TERBACA (isi manual)",
+  "os": "Windows-11-10.0.26300-SP0",
+  "arsitektur": "AMD64",
+  "kontainer_terdeteksi": false,
+  "python": "3.13.14",
+  "implementasi_python": "CPython",
+  "kompiler_python": "MSC v.1944 64 bit (AMD64)",
+  "pythonhashseed": "tidak diatur",
+  "timer": "time.perf_counter_ns",
+  "timer_implementasi": "QueryPerformanceCounter()",
+  "timer_resolusi_s": 1e-07,
+  "timer_overhead_perkiraan_ns": 108.7,
+  "parameter": {
+    "ukuran": [
+      1000,
+      10000,
+      100000
+    ],
+    "ulang": 10,
+    "hit": 50,
+    "miss": 50,
+    "warmup_putaran": 2,
+    "seed_dasar": 42,
+    "seed_per_ukuran": "42 + N"
+  },
+  "validasi": {
+    "pencarian": 9000,
+    "cocok": 9000,
+    "oracle_gagal": 0
+  }
+}

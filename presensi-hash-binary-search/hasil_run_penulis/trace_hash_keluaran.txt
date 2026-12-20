@@ -1,0 +1,36 @@
+Ukuran tabel = 5 (prima pertama >= 1,5 x 3)
+Fungsi hash  : h = (h * 131 + ord(c)) mod 5, h awal = 0
+
+[1] Table A.1 - nilai h setelah tiap digit
+  2410001234 : 0, 2, 1, 4, 2, 0, 4, 4, 0, 2  -> laci 2
+  2410005678 : 0, 2, 1, 4, 2, 0, 3, 2, 2, 3  -> laci 3
+  2410009999 : 0, 2, 1, 4, 2, 0, 2, 4, 1, 3  -> laci 3
+  2410000000 : 0, 2, 1, 4, 2, 0, 3, 1, 4, 2  -> laci 2
+
+[2] Table 4 - isi tabel hash awal (depan ke belakang)
+  laci 0 : (kosong)
+  laci 1 : (kosong)
+  laci 2 : Budi Santoso (2410001234)
+  laci 3 : Andi Wijaya (2410009999) -> Siti Aminah (2410005678)
+  laci 4 : (kosong)
+
+[3] Pencarian pada Hash Table
+  2410001234 -> laci 2, 1 pemeriksaan, Budi Santoso
+  2410005678 -> laci 3, 2 pemeriksaan, Siti Aminah
+  2410009999 -> laci 3, 1 pemeriksaan, Andi Wijaya
+  2410000000 -> laci 2, 1 pemeriksaan, tidak ditemukan
+
+[4] Pembanding Linear Search (urutan data: Budi, Siti, Andi)
+  2410001234 -> 1 pemeriksaan, Budi Santoso
+  2410005678 -> 2 pemeriksaan, Siti Aminah
+  2410009999 -> 3 pemeriksaan, Andi Wijaya
+  2410000000 -> 3 pemeriksaan, tidak ditemukan
+
+[5] Efek urutan penyisipan (Andi, Siti, Budi)
+  laci 0 : (kosong)
+  laci 1 : (kosong)
+  laci 2 : Budi Santoso (2410001234)
+  laci 3 : Siti Aminah (2410005678) -> Andi Wijaya (2410009999)
+  laci 4 : (kosong)
+  2410005678 -> laci 3, 1 pemeriksaan
+  2410009999 -> laci 3, 2 pemeriksaan
