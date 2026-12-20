@@ -1,0 +1,173 @@
+{
+  "1000": {
+    "kirim_sukses_awal": {
+      "n": 100,
+      "mean_us": 29.269,
+      "median_us": 26.95,
+      "p95_us": 43.4,
+      "p99_us": 79.7,
+      "max_us": 87.4
+    },
+    "kirim_sukses_akhir": {
+      "n": 100,
+      "mean_us": 59.926,
+      "median_us": 47.849999999999994,
+      "p95_us": 144.5,
+      "p99_us": 348.9,
+      "max_us": 554.6
+    },
+    "kirim_duplikat": {
+      "n": 1000,
+      "mean_us": 38.4347,
+      "median_us": 22.8,
+      "p95_us": 72.9,
+      "p99_us": 183.9,
+      "max_us": 1773.7
+    },
+    "kirim_nim_tak_terdaftar": {
+      "n": 1000,
+      "mean_us": 4.8799,
+      "median_us": 5.5,
+      "p95_us": 6.7,
+      "p99_us": 7.6,
+      "max_us": 28.7
+    },
+    "make_key_ns_per_panggilan": 531.74,
+    "put_ns_per_insert": {
+      "mean": 3851.23,
+      "min": 3178.6,
+      "n": 10
+    },
+    "get_hit_us": {
+      "mean_us": 3.0876,
+      "sd_us": 0.089521195503883,
+      "n": 10
+    },
+    "get_miss_us": {
+      "mean_us": 3.0744,
+      "sd_us": 0.3506233179797245,
+      "n": 10
+    },
+    "get_hit_termasuk_make_key_us": {
+      "mean_us": 3.6348000000000003,
+      "sd_us": 0.43378253640377107,
+      "n": 10
+    },
+    "alpha_presensi": 0.6618133686300464,
+    "bucket_presensi": 1511
+  },
+  "10000": {
+    "kirim_sukses_awal": {
+      "n": 1000,
+      "mean_us": 28.7525,
+      "median_us": 25.7,
+      "p95_us": 50.3,
+      "p99_us": 67.0,
+      "max_us": 282.8
+    },
+    "kirim_sukses_akhir": {
+      "n": 1000,
+      "mean_us": 35.7394,
+      "median_us": 27.4,
+      "p95_us": 62.1,
+      "p99_us": 107.0,
+      "max_us": 673.0
+    },
+    "kirim_duplikat": {
+      "n": 1000,
+      "mean_us": 23.5523,
+      "median_us": 21.7,
+      "p95_us": 37.1,
+      "p99_us": 55.1,
+      "max_us": 103.3
+    },
+    "kirim_nim_tak_terdaftar": {
+      "n": 1000,
+      "mean_us": 3.8865,
+      "median_us": 3.5,
+      "p95_us": 6.5,
+      "p99_us": 8.8,
+      "max_us": 14.2
+    },
+    "make_key_ns_per_panggilan": 299.482,
+    "put_ns_per_insert": {
+      "mean": 3435.839,
+      "min": 3187.07,
+      "n": 10
+    },
+    "get_hit_us": {
+      "mean_us": 3.4998,
+      "sd_us": 0.30928656255611525,
+      "n": 10
+    },
+    "get_miss_us": {
+      "mean_us": 3.3048,
+      "sd_us": 0.31875898244424256,
+      "n": 10
+    },
+    "get_hit_termasuk_make_key_us": {
+      "mean_us": 4.0466,
+      "sd_us": 0.4969087105964903,
+      "n": 10
+    },
+    "alpha_presensi": 0.6660893891960301,
+    "bucket_presensi": 15013
+  },
+  "100000": {
+    "kirim_sukses_awal": {
+      "n": 1000,
+      "mean_us": 25.5697,
+      "median_us": 25.2,
+      "p95_us": 26.4,
+      "p99_us": 34.4,
+      "max_us": 77.1
+    },
+    "kirim_sukses_akhir": {
+      "n": 1000,
+      "mean_us": 29.6654,
+      "median_us": 26.8,
+      "p95_us": 44.6,
+      "p99_us": 75.1,
+      "max_us": 181.9
+    },
+    "kirim_duplikat": {
+      "n": 1000,
+      "mean_us": 28.8309,
+      "median_us": 22.4,
+      "p95_us": 55.9,
+      "p99_us": 130.0,
+      "max_us": 319.7
+    },
+    "kirim_nim_tak_terdaftar": {
+      "n": 1000,
+      "mean_us": 3.4951,
+      "median_us": 3.4,
+      "p95_us": 4.2,
+      "p99_us": 5.3,
+      "max_us": 12.9
+    },
+    "make_key_ns_per_panggilan": 340.4892,
+    "put_ns_per_insert": {
+      "mean": 3676.9984,
+      "min": 3299.541,
+      "n": 10
+    },
+    "get_hit_us": {
+      "mean_us": 3.8288,
+      "sd_us": 0.40603141640901524,
+      "n": 10
+    },
+    "get_miss_us": {
+      "mean_us": 3.412,
+      "sd_us": 0.1073478251086419,
+      "n": 10
+    },
+    "get_hit_termasuk_make_key_us": {
+      "mean_us": 4.248,
+      "sd_us": 0.7028475415526946,
+      "n": 10
+    },
+    "alpha_presensi": 0.6666622222518517,
+    "bucket_presensi": 150001
+  }
+}
